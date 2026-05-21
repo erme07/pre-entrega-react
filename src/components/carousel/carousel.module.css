@@ -1,0 +1,50 @@
+.carousel{
+    margin-top: 40px;
+    margin-bottom: 80px;
+    background-color: rgb(230, 199, 68);
+    position: relative;
+    overflow: hidden;
+}
+.carousel::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 20px;
+    height: 100%;
+    background: linear-gradient(to right, rgb(230, 199, 68), rgba(230, 200, 68, 0));
+    z-index: 10;
+}
+.carousel::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 20px;
+    height: 100%;
+    background: linear-gradient(to left, rgb(230, 199, 68), rgba(230, 200, 68, 0));
+    z-index: 10;
+}
+.carousel > div{
+    padding: 30px 0;
+    display: flex;
+    align-items: center;
+    
+    min-height: 185px;
+}
+.carousel__inner{
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    gap: 50px;
+    animation: slideMedium 20s linear infinite;
+    mix-blend-mode: multiply;
+}
+.carousel__img{
+    mix-blend-mode: multiply;
+}
+
+@keyframes slideMedium {
+    from {transform: translateX(0);}
+    to {transform: translateX(calc(-50% - 25px));}
+}

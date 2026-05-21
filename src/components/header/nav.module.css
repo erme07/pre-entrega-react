@@ -1,0 +1,19 @@
+.nav{
+    font-size: 18px;
+    font-weight: 500;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+.nav__menu{
+    display: flex;
+    gap: 50px;
+}
+.nav__menu a{
+    border-bottom: 4px solid transparent;
+    transition: border-bottom 150ms ease;
+}
+.nav__menu a:hover{
+    border-bottom: 4px solid #e6c744;
+}

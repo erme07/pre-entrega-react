@@ -1,0 +1,223 @@
+.welcome {
+    width: 100%;
+    font-family: poppins, sans-serif;
+}
+
+.welcome__wrapper {
+    min-height: 100vh;
+    padding-top: 80px;
+    display: flex;
+    align-items: center;
+}
+
+@media (min-width: 768px) {
+    .welcome__wrapper {
+        min-height: 0px;
+        padding-top: 100px;
+    }
+}
+
+@media (min-width: 1536px) {
+    .welcome__wrapper {
+        padding-top: 140px;
+    }
+}
+
+.welcome__card {
+    width: 100%;
+    background-color: #F4F6F5;
+    background-image: url(../../public/img/hero.webp);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: right bottom;
+    /* background-position: 400px; */
+    background-origin: content-box;
+    border-radius: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 50px 60px 0px 10%;
+    gap: 6vw;
+    position: relative;
+}
+
+@media (min-width: 768px) {
+    .welcome__card {
+        padding-left: 60px;
+        gap: 20px;
+    }
+}
+
+@media (min-width: 1280px) {
+    .welcome__card {
+        padding-left: 100px;
+    }
+}
+
+@media (min-width: 1536px) {
+    .welcome__card {
+        border-radius: 60px;
+        padding-top: 60px;
+        gap: 50px;
+    }
+}
+
+.welcome__title {
+    color: #111111;
+    font-weight: 900;
+    line-height: 1.2;
+    font-size: 40px;
+}
+
+@media (min-width: 768px) {
+    .welcome__title {
+        font-size: 55px;
+    }
+}
+
+@media (min-width: 1280px) {
+    .welcome__title {
+        font-size: 60px;
+    }
+}
+
+@media (min-width: 1536px) {
+    .welcome__title {
+        font-size: 86px;
+    }
+}
+
+.welcome__titleHighlight,
+.welcome__titleHighlightAlt {
+    position: relative;
+    display: inline-block;
+}
+
+.welcome__titleHighlight::before,
+.welcome__titleHighlightAlt::before {
+    content: "";
+    position: absolute;
+    top: -8px;
+    bottom: 0;
+    left: -20px;
+    transform: rotate(-2deg);
+    background-color: #ffffff;
+    z-index: 0;
+}
+
+.welcome__titleHighlight::before {
+    right: -33%;
+}
+
+.welcome__titleHighlightAlt::before {
+    right: -25%;
+    top: -8px;
+    bottom: 4px;
+    background-color: #e9c248;
+}
+
+.welcome__titleText {
+    position: relative;
+}
+
+.welcome__titleBlock {
+    display: block;
+}
+
+.welcome__subtitle {
+    color: #111111;
+    letter-spacing: -0.03em;
+    font-size: 18px;
+}
+
+@media (min-width: 768px) {
+    .welcome__subtitle {
+        font-size: 20px;
+    }
+}
+
+@media (min-width: 1280px) {
+    .welcome__subtitle {
+        font-size: 22px;
+    }
+}
+
+@media (min-width: 1536px) {
+    .welcome__subtitle {
+        font-size: 28px;
+    }
+}
+
+.welcome__button {
+    width: 80%;
+    padding: 7% 0;
+    font-weight: 500;
+    color: #ffffff;
+    background-color: #000000;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-bottom: 60px;
+    font-size: 18px;
+}
+
+@media (min-width: 768px) {
+    .welcome__button {
+        width: 180px;
+        padding: 0;
+        height: 60px;
+        font-size: 20px;
+    }
+}
+
+@media (min-width: 1536px) {
+    .welcome__button {
+        width: 220px;
+        height: 80px;
+        font-size: 26px;
+    }
+}
+
+.welcome__star {
+    position: absolute;
+    color: #E7E6E6;
+    display: none;
+}
+
+@media (min-width: 768px) {
+    .welcome__star {
+        display: block;
+    }
+}
+
+.welcome__starTopLeft {
+    top: 8%;
+    left: 55%;
+}
+
+@media (min-width: 1024px) {
+    .welcome__starTopLeft {
+        left: 45%;
+    }
+}
+
+.welcome__starBottomLeft {
+    bottom: 3%;
+    left: 58%;
+}
+
+@media (min-width: 1024px) {
+    .welcome__starBottomLeft {
+        left: 47%;
+    }
+}
+
+.welcome__starTopRight {
+    top: 11%;
+    right: 13%;
+}
+
+.welcome__starBottomRight {
+    bottom: 9%;
+    right: 4%;
+}

@@ -1,0 +1,26 @@
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    color: black;
+}
+
+.logo__text{
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: 900;
+}
+.logo__icon{
+    width:28px;
+    height: 28px;
+}
+
+footer .logo {color: white;}
+footer .logo:hover{color:#e6c744}
+
+footer .logo__icon{
+    width: 32px;
+    height: 32px;
+}
+footer .logo__text {font-size: 40px;}

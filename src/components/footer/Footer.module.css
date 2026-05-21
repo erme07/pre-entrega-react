@@ -1,0 +1,41 @@
+.footer{
+    background-color: black;
+    color: #8e8e8e;
+    height: 450px;
+    display: flex;
+    flex-direction: column;
+    font-size: 18px;
+}
+
+.footer > div:first-child{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.footer__block{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.subfooter{
+    border-top: rgb(50, 36, 11) solid 1px;
+    height: 70px;
+    font-size: 14px;
+}
+.subfooter div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+.subfooter__menu{
+    display: flex;
+    gap: 20px;
+}
+.subfooter__menu li{
+    cursor: pointer;
+}
+.subfooter__menu li:hover{
+    color: white;
+}
