@@ -1,0 +1,676 @@
+[
+    {
+        "id": 1,
+        "name": "Oversize Hoodie",
+        "description": "Premium unisex oversized cotton hoodie with soft fleece interior and kangaroo pocket.",
+        "category": "hoodies",
+        "discount": 20,
+        "price": 25000,
+        "finalPrice": 20000,
+        "variants": [
+            {
+                "color": "Pink",
+                "hex": "#FFC0CB",
+                "image": "./img/products/hoodies/hoodie_a-pink.jpg",
+                "sizes": [
+                    {
+                        "size": "S",
+                        "stock": 4
+                    },
+                    {
+                        "size": "M",
+                        "stock": 6
+                    },
+                    {
+                        "size": "L",
+                        "stock": 3
+                    }
+                ]
+            },
+            {
+                "color": "Black",
+                "hex": "#000000",
+                "image": "./img/products/hoodies/hoodie_a-black.jpg",
+                "sizes": [
+                    {
+                        "size": "S",
+                        "stock": 3
+                    },
+                    {
+                        "size": "M",
+                        "stock": 1
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Frieze Hoodie",
+        "description": "Premium unisex oversized cotton hoodie with soft fleece interior and kangaroo pocket.",
+        "category": "hoodies",
+        "discount": 25,
+        "price": 28000,
+        "finalPrice": 21000,
+        "variants": [
+            {
+                "color": "Pink",
+                "hex": "#FFC0CB",
+                "image": "./img/products/hoodies/hoodie_b-pink.jpg",
+                "sizes": [
+                    {
+                        "size": "XS",
+                        "stock": 7
+                    },
+                    {
+                        "size": "S",
+                        "stock": 5
+                    },
+                    {
+                        "size": "M",
+                        "stock": 8
+                    },
+                    {
+                        "size": "XL",
+                        "stock": 3
+                    }
+                ]
+            },
+            {
+                "color": "Yellow",
+                "hex": "#FFFF00",
+                "image": "./img/products/hoodies/hoodie_b-yellow.jpg",
+                "sizes": [
+                    {
+                        "size": "S",
+                        "stock": 3
+                    },
+                    {
+                        "size": "M",
+                        "stock": 1
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Lightweight Hoodie",
+        "description": "Lightweight unisex cotton hoodie with soft fleece interior and kangaroo pocket.",
+        "category": "hoodies",
+        "discount": 0,
+        "price": 20000,
+        "finalPrice": 20000,
+        "variants": [
+            {
+                "color": "Grey",
+                "hex": "#808080",
+                "image": "./img/products/hoodies/hoodie_c-grey.jpg",
+                "sizes": [
+                    {
+                        "size": "XS",
+                        "stock": 2
+                    },
+                    {
+                        "size": "S",
+                        "stock": 3
+                    },
+                    {
+                        "size": "M",
+                        "stock": 1
+                    },
+                    {
+                        "size": "L",
+                        "stock": 8
+                    }
+                ]
+            },
+            {
+                "color": "Black",
+                "hex": "#000000",
+                "image": "./img/products/hoodies/hoodie_c-black.jpg",
+                "sizes": [
+                    {
+                        "size": "S",
+                        "stock": 4
+                    },
+                    {
+                        "size": "M",
+                        "stock": 2
+                    },
+                    {
+                        "size": "XL",
+                        "stock": 5
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Classic Hoodie",
+        "description": "A classic unisex cotton hoodie with soft fleece interior.",
+        "category": "hoodies",
+        "discount": 0,
+        "price": 15000,
+        "finalPrice": 15000,
+        "variants": [
+            {
+                "color": "Salmon",
+                "hex": "#FF8C69",
+                "image": "./img/products/hoodies/hoodie_d-salmon.jpg",
+                "sizes": [
+                    {
+                        "size": "XS",
+                        "stock": 5
+                    },
+                    {
+                        "size": "S",
+                        "stock": 6
+                    },
+                    {
+                        "size": "M",
+                        "stock": 4
+                    },
+                    {
+                        "size": "XL",
+                        "stock": 3
+                    }
+                ]
+            },
+            {
+                "color": "Grey",
+                "hex": "#808080",
+                "image": "./img/products/hoodies/hoodie_d-grey.jpg",
+                "sizes": [
+                    {
+                        "size": "S",
+                        "stock": 4
+                    },
+                    {
+                        "size": "M",
+                        "stock": 2
+                    },
+                    {
+                        "size": "XL",
+                        "stock": 5
+                    }
+                ]
+            },
+            {
+                "color": "White",
+                "hex": "#FFFFFF",
+                "image": "./img/products/hoodies/hoodie_d-white.jpg",
+                "sizes": [
+                    {
+                        "size": "XS",
+                        "stock": 2
+                    },
+                    {
+                        "size": "S",
+                        "stock": 12
+                    },
+                    {
+                        "size": "M",
+                        "stock": 6
+                    },
+                    {
+                        "size": "L",
+                        "stock": 4
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Jeans bassic skinny fit",
+        "description": "Jeans bassic skinny fit with stretch for comfort and a sleek silhouette.",
+        "category": "pants",
+        "discount": 0,
+        "price": 29000,
+        "finalPrice": 29000,
+        "variants": [
+            {
+                "color": "Red",
+                "hex": "#FF0000",
+                "image": "./img/products/pants/pant_a-red.jpg",
+                "sizes": [
+                    {
+                        "size": "XS",
+                        "stock": 5
+                    },
+                    {
+                        "size": "S",
+                        "stock": 6
+                    },
+                    {
+                        "size": "M",
+                        "stock": 4
+                    },
+                    {
+                        "size": "XL",
+                        "stock": 3
+                    }
+                ]
+            },
+            {
+                "color": "Orange",
+                "hex": "#FFA500",
+                "image": "./img/products/pants/pant_a-orange.jpg",
+                "sizes": [
+                    {
+                        "size": "XS",
+                        "stock": 5
+                    },
+                    {
+                        "size": "S",
+                        "stock": 3
+                    },
+                    {
+                        "size": "M",
+                        "stock": 7
+                    },
+                    {
+                        "size": "XL",
+                        "stock": 2
+                    }
+                ]
+            },
+            {
+                "color": "White",
+                "hex": "#FFFFFF",
+                "image": "./img/products/pants/pant_a-white.jpg",
+                "sizes": [
+                    {
+                        "size": "XS",
+                        "stock": 4
+                    },
+                    {
+                        "size": "S",
+                        "stock": 2
+                    },
+                    {
+                        "size": "M",
+                        "stock": 4
+                    },
+                    {
+                        "size": "L",
+                        "stock": 2
+                    },
+                    {
+                        "size": "XL",
+                        "stock": 4
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "name": "Wide leg pants",
+        "description": "Wide leg pants for a relaxed and comfortable fit.",
+        "category": "pants",
+        "discount": 0,
+        "price": 27000,
+        "finalPrice": 27000,
+        "variants": [
+            {
+                "color": "Red",
+                "hex": "#FF0000",
+                "image": "./img/products/pants/pant_b-red.jpg",
+                "sizes": [
+                    {
+                        "size": "S",
+                        "stock": 2
+                    },
+                    {
+                        "size": "M",
+                        "stock": 5
+                    },
+                    {
+                        "size": "L",
+                        "stock": 4
+                    },
+                    {
+                        "size": "XL",
+                        "stock": 4
+                    }
+                ]
+            },
+            {
+                "color": "Black",
+                "hex": "#000000",
+                "image": "./img/products/pants/pant_b-black.jpg",
+                "sizes": [
+                    {
+                        "size": "XS",
+                        "stock": 3
+                    },
+                    {
+                        "size": "M",
+                        "stock": 5
+                    },
+                    {
+                        "size": "XL",
+                        "stock": 6
+                    }
+                ]
+            },
+            {
+                "color": "White",
+                "hex": "#FFFFFF",
+                "image": "./img/products/pants/pant_b-white.jpg",
+                "sizes": [
+                    {
+                        "size": "XS",
+                        "stock": 2
+                    },
+                    {
+                        "size": "S",
+                        "stock": 5
+                    },
+                    {
+                        "size": "M",
+                        "stock": 7
+                    },
+                    {
+                        "size": "L",
+                        "stock": 1
+                    },
+                    {
+                        "size": "XL",
+                        "stock": 4
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "name": "Gabardine trousers skinny fit",
+        "description": "Gabardine trousers skinny fit with a sleek silhouette and comfortable stretch.",
+        "category": "pants",
+        "discount": 5,
+        "price": 30000,
+        "finalPrice": 28500,
+        "variants": [
+            {
+                "color": "Green",
+                "hex": "#00FF00",
+                "image": "./img/products/pants/pant_d-green.png",
+                "sizes": [
+                    {
+                        "size": "S",
+                        "stock": 3
+                    },
+                    {
+                        "size": "M",
+                        "stock": 5
+                    },
+                    {
+                        "size": "L",
+                        "stock": 4
+                    }
+                ]
+            },
+            {
+                "color": "Pink",
+                "hex": "#FFC0CB",
+                "image": "./img/products/pants/pant_d-pink.jpg",
+                "sizes": [
+                    {
+                        "size": "L",
+                        "stock": 6
+                    },
+                    {
+                        "size": "XL",
+                        "stock": 5
+                    }
+                ]
+            },
+            {
+                "color": "Purple",
+                "hex": "#800080",
+                "image": "./img/products/pants/pant_d-purple.jpg",
+                "sizes": [
+                    {
+                        "size": "S",
+                        "stock": 2
+                    },
+                    {
+                        "size": "M",
+                        "stock": 5
+                    },
+                    {
+                        "size": "L",
+                        "stock": 6
+                    },
+                    {
+                        "size": "XL",
+                        "stock": 4
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "name": "Classic bootcut jeans",
+        "description": "Classic bootcut jeans with a comfortable fit and durable fabric.",
+        "category": "pants",
+        "discount": 0,
+        "price": 26000,
+        "finalPrice": 26000,
+        "variants": [
+            {
+                "color": "Grey",
+                "hex": "#808080",
+                "image": "./img/products/pants/pant_e-grey.jpg",
+                "sizes": [
+                    {
+                        "size": "S",
+                        "stock": 2
+                    },
+                    {
+                        "size": "M",
+                        "stock": 7
+                    },
+                    {
+                        "size": "L",
+                        "stock": 5
+                    },
+                    {
+                        "size": "XL",
+                        "stock": 3
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "name": "Jean Wide Leg Classic Blue",
+        "description": "Jean Wide Leg Classic Blue with a relaxed fit and timeless style.",
+        "category": "pants",
+        "discount": 0,
+        "price": 25000,
+        "finalPrice": 25000,
+        "variants": [
+            {
+                "color": "Blue",
+                "hex": "#0000FF",
+                "image": "./img/products/pants/pant_f-blue.jpg",
+                "sizes": [
+                    {
+                        "size": "XS",
+                        "stock": 5
+                    },
+                    {
+                        "size": "M",
+                        "stock": 2
+                    },
+                    {
+                        "size": "L",
+                        "stock": 3
+                    },
+                    {
+                        "size": "XL",
+                        "stock": 2
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 10,
+        "name": "Printed Cotton Gathered Skirt",
+        "description": "Printed Cotton Gathered Skirt with a relaxed fit and timeless style.",
+        "category": "skirts",
+        "discount": 0,
+        "price": 11000,
+        "finalPrice": 11000,
+        "variants": [
+            {
+                "color": "Pink",
+                "hex": "#FFC0CB",
+                "image": "./img/products/skirts/skirt_a-pink.jpg",
+                "sizes": [
+                    {
+                        "size": "XS",
+                        "stock": 1
+                    },
+                    {
+                        "size": "M",
+                        "stock": 2
+                    },
+                    {
+                        "size": "L",
+                        "stock": 4
+                    },
+                    {
+                        "size": "XL",
+                        "stock": 1
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 11,
+        "name": "Double Layer Mesh Pleated Skirt",
+        "description": "Double Layer Mesh Pleated Skirt with a relaxed fit and timeless style.",
+        "category": "skirts",
+        "discount": 0,
+        "price": 15000,
+        "finalPrice": 15000,
+        "variants": [
+            {
+                "color": "White",
+                "hex": "#FFFFFF",
+                "image": "./img/products/skirts/skirt_b-white.jpg",
+                "sizes": [
+                    {
+                        "size": "XS",
+                        "stock": 1
+                    },
+                    {
+                        "size": "S",
+                        "stock": 5
+                    },
+                    {
+                        "size": "M",
+                        "stock": 3
+                    },
+                    {
+                        "size": "L",
+                        "stock": 3
+                    }
+                ]
+            },
+            {
+                "color": "Yellow",
+                "hex": "#FFFF00",
+                "image": "./img/products/skirts/skirt_b-yellow.jpg",
+                "sizes": [
+                    {
+                        "size": "S",
+                        "stock": 2
+                    },
+                    {
+                        "size": "M",
+                        "stock": 6
+                    },
+                    {
+                        "size": "L",
+                        "stock": 2
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "name": "Summer Floral Elastic Waist Skirt",
+        "description": "Summer Floral Elastic Waist Skirt with a relaxed fit and timeless style.",
+        "category": "skirts",
+        "discount": 15,
+        "price": 15000,
+        "finalPrice": 12750,
+        "variants": [
+            {
+                "color": "Black",
+                "hex": "#000000",
+                "image": "./img/products/skirts/skirt_c-black.jpg",
+                "sizes": [
+                    {
+                        "size": "XS",
+                        "stock": 3
+                    },
+                    {
+                        "size": "L",
+                        "stock": 5
+                    },
+                    {
+                        "size": "XL",
+                        "stock": 6
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 13,
+        "name": "polka dot skirt with side slit",
+        "description": "Polka dot skirt with side slit and a relaxed fit and timeless style.",
+        "category": "skirts",
+        "discount": 0,
+        "price": 12000,
+        "finalPrice": 12000,
+        "variants": [
+            {
+                "color": "Blue",
+                "hex": "#0000FF",
+                "image": "./img/products/skirts/skirt_d-blue.jpg",
+                "sizes": [
+                    {
+                        "size": "XS",
+                        "stock": 2
+                    },
+                    {
+                        "size": "L",
+                        "stock": 3
+                    },
+                    {
+                        "size": "XL",
+                        "stock": 3
+                    },
+                    {
+                        "size": "XL",
+                        "stock": 4
+                    }
+                ]
+            }
+        ]
+    }
+]

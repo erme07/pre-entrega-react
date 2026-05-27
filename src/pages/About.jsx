@@ -4,7 +4,7 @@ const About = () => {
     return (
         <>
         <Layout>
-            <h1>about</h1>
+            <h1 style={{ marginTop: '100px' }}>about</h1>
         </Layout>
         </>
     )

@@ -4,7 +4,7 @@ const Contact = () => {
     return (
         <>
         <Layout>
-            <h1>contact</h1>
+            <h1 style={{ marginTop: '100px' }}>contact</h1>
         </Layout>
         </>
     )

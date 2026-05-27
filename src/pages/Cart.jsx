@@ -5,7 +5,7 @@ const Cart = () => {
     return (
         <>
         <Layout>
-            <h1>cart</h1>
+            <h1 style={{ marginTop: '100px' }}>cart</h1>
         </Layout>
         </>
     )

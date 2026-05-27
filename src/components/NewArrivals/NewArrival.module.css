@@ -1,0 +1,181 @@
+.newArrival {
+    margin-bottom: 100px;
+}
+
+.newArrival__wrapper {
+    margin-bottom: 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.newArrival__heading {
+    display: inline-block;
+    position: relative;
+    padding-right: 10px;
+    align-self: flex-start;
+}
+
+.newArrival__title {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 900;
+    font-size: 40px;
+    line-height: 1.1;
+    margin: 0;
+}
+
+.newArrival__titleHighlight {
+    position: relative;
+    display: inline-block;
+}
+
+.newArrival__shape {
+    position: absolute;
+    top: 45%;
+    right: -3%;
+    z-index: -1;
+    width: 70%;
+    height: 32px;
+    color: #E6C744;
+}
+
+.newArrival__cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.newArrival__card {
+    width: 100%;
+    max-width: 100%;
+    font-weight: 500;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+}
+
+.newArrival__cardImage {
+    width: 100%;
+    border-radius: 20px;
+    display: block;
+}
+
+.newArrival__cardBody {
+    width: 100%;
+    position: relative;
+    text-align: center;
+}
+
+.newArrival__cardBodyLeft {
+    text-align: center;
+}
+
+.newArrival__cardTitle {
+    font-family: 'Poppins', sans-serif;
+    /* margin: 0 0 8px; */
+    font-size: 20px;
+    color: #191919;
+    letter-spacing: -0.03em;
+}
+
+.newArrival__cardSubtitle {
+    font-family: 'Poppins', sans-serif;
+    display: block;
+    font-size: 16px;
+    color: #7f7f7f;
+    letter-spacing: -0.02em;
+}
+
+.newArrival__arrow {
+    display: none;
+    position: absolute;
+    right: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 30px;
+    height: 20px;
+    transition: transform 0.3s ease;
+}
+
+.newArrival__card:hover .newArrival__arrow {
+    animation: move .5s infinite alternate;
+}
+
+.newArrival__button {
+    align-self: center;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #fff;
+    background-color: #191919;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+@keyframes move {
+    from { transform: translate(0px, -50%); }
+    to { transform: translate(15px, -50%); }
+}
+
+
+@media (min-width: 768px) {
+
+    .newArrival__cards {
+        gap: 0;
+    }
+
+    .newArrival__card {
+        max-width: 240px;
+        align-items: flex-start;
+    }
+
+    .newArrival__cardBody {
+        text-align: left;
+    }
+
+    .newArrival__cardTitle {
+        font-size: 24px;
+    }
+
+    .newArrival__cardSubtitle {
+        font-size: 20px;
+    }
+}
+
+@media (min-width: 1024px) {
+
+    .newArrival__card {
+        max-width: 320px;
+    }
+
+    .newArrival__arrow {
+        display: block;
+    }
+}
+
+@media (min-width: 1280px) {
+    .newArrival__card {
+        max-width: 380px;
+    }
+}
+
+@media (min-width: 1536px) {
+    .newArrival__card {
+        max-width: 450px;
+    }
+
+    .newArrival__title {
+        font-size: 48px;
+    }
+
+    .newArrival__cardTitle {
+        font-size: 32px;
+    }
+
+    .newArrival__cardSubtitle {
+        font-size: 24px;
+    }
+}

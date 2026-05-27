@@ -1,0 +1,35 @@
+.section__header {
+    display: inline-block;
+    position: relative;
+    padding-right: 10px;
+    align-self: flex-start;
+}
+
+.section__title {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 900;
+    font-size: 40px;
+    line-height: 1.1;
+    margin: 0;
+}
+.section__titleHighlight {
+    position: relative;
+    display: inline-block;
+}
+
+.section__titleShape {
+    position: absolute;
+    top: 45%;
+    right: -3%;
+    z-index: -1;
+    width: 70%;
+    height: 32px;
+    color: #E6C744;
+}
+
+@media (min-width: 1536px) {
+
+    .section__title {
+        font-size: 48px;
+    }
+}
